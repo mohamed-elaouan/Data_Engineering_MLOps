@@ -1,0 +1,36 @@
+2026-05-15 18:01:02,127 - INFO - Data Ingestion Pipleine Started..../
+2026-05-15 18:01:02,129 - ERROR - Error connecting to the database: connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+2026-05-15 18:01:02,129 - ERROR - Error while extracting data CustomException.__init__() missing 1 required positional argument: 'error_detail'
+2026-05-15 18:01:02,129 - ERROR - Error while Data Ingestion Piplleine Error in /mnt/c/Users/think/Desktop/MLOps Bootcamp/User_Survival_Prediction_Titanic/src/data_ingestion.py , line 40 : CustomException.__init__() missing 1 required positional argument: 'error_detail'
+2026-05-15 18:21:08,500 - INFO - Data Ingestion Pipleine Started..../
+2026-05-15 18:21:08,503 - ERROR - Error connecting to the database: connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+2026-05-15 18:21:08,504 - ERROR - Error while extracting data CustomException.__init__() missing 1 required positional argument: 'error_detail'
+2026-05-15 18:21:08,505 - ERROR - Error while Data Ingestion Piplleine Error in /mnt/c/Users/think/Desktop/MLOps Bootcamp/User_Survival_Prediction_Titanic/src/data_ingestion.py , line 40 : CustomException.__init__() missing 1 required positional argument: 'error_detail'
+2026-05-15 20:20:38,805 - INFO - Data Ingestion Pipleine Started..../
+2026-05-15 20:20:38,818 - INFO - Database connection established successfully.
+2026-05-15 20:20:38,818 - INFO - Successfully connected to the database.
+2026-05-15 20:20:38,997 - INFO - Data extracted from DB
+2026-05-15 20:20:39,019 - INFO - Data Splitting and saving done
+2026-05-15 20:20:39,019 - INFO - End of Data Ingestion Pipline..
+2026-05-15 20:22:45,740 - INFO - Data Ingestion Pipleine Started..../
+2026-05-15 20:22:45,747 - INFO - Database connection established successfully.
+2026-05-15 20:22:45,747 - INFO - Successfully connected to the database.
+2026-05-15 20:22:45,879 - INFO - Data extracted from DB
+2026-05-15 20:22:45,889 - INFO - Data Splitting and saving done
+2026-05-15 20:22:45,889 - INFO - End of Data Ingestion Pipline..
+2026-05-15 20:23:46,799 - INFO - Data Ingestion Pipleine Started..../
+2026-05-15 20:23:46,811 - INFO - Database connection established successfully.
+2026-05-15 20:23:46,811 - INFO - Successfully connected to the database.
+2026-05-15 20:23:46,934 - INFO - Data extracted from DB
+2026-05-15 20:23:46,945 - INFO - Data Splitting and saving done
+2026-05-15 20:23:46,945 - INFO - End of Data Ingestion Pipline..
+2026-05-15 20:25:43,129 - INFO - Data Ingestion Pipeline Started
+2026-05-15 20:25:43,172 - INFO - Database engine created successfully.
+2026-05-15 20:25:43,193 - INFO - Data extracted successfully from PostgreSQL.
+2026-05-15 20:25:43,193 - INFO - Dataset shape: (891, 12)
+2026-05-15 20:25:43,202 - INFO - Train and test datasets saved successfully.
+2026-05-15 20:25:43,202 - INFO - Data Ingestion Pipeline Completed Successfully

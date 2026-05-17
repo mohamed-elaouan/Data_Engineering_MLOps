@@ -1,0 +1,19 @@
+.git
+.env
+.DS_Store
+airflow_settings.yaml
+__pycache__/
+astro
+.venv
+.astro/standalone/
+airflow-webserver.pid
+webserver_config.py
+airflow.cfg
+airflow.db
+ALL+MATERIALS+-+3
+ALL+MATERIALS+-+3.zip
+venv
+artifacts/*
+learningprojects-486111-b453d7f67430.json
+echo "*.json" 
+include/gcp-key.json

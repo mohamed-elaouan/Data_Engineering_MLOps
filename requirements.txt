@@ -1,0 +1,5 @@
+pandas
+numpy
+setuptools
+apache-airflow-providers-google
+apache-airflow-providers-postgres
