@@ -2,8 +2,12 @@ pandas
 numpy
 setuptools
 psycopg2
+python-dotenv
 scikit-learn
 imbalanced-learn
 sqlalchemy
 psycopg2-binary
 redis
+flask
+alibi-detect
+prometheus_client
